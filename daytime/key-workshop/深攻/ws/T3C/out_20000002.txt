@@ -1,0 +1,29 @@
+N=20000002 L=16.811 z=28.39 U=V=271  sieve 2.3s
+|GP|=59010 |cand|=29365 comp weight c=3.952
+mu {'total': -13341.2, 'LamV': 21.0, 'I1': np.float64(-15651.7), 'minusI2': np.float64(3304.2), 'II': np.float64(-1014.7), 'check': np.float64(0.0)} 0.9s
+nu_fake {'total': 1763072.9, 'LamV': 34.3, 'I1': np.float64(-15651.7), 'minusI2': np.float64(3290.9), 'II': np.float64(1775399.4), 'check': np.float64(0.0)} 0.9s
+random {'total': 8700.6, 'LamV': -14.2, 'I1': np.float64(10846.6), 'minusI2': np.float64(-1934.3), 'II': np.float64(-197.5), 'check': np.float64(0.0)} 0.9s
+Goldbach weight 2*sum_GP log m = 1776414.1
+sqrt(sum Lam^2 F^2) (random scale) = 6023.5
+
+(2) X(A) = sum_{p1~A,p2>U} log p2 F(p1p2) ; z-score vs sqrt(sum (log p2)^2 F^2)
+A=     272  mu z=  +0.02  nu z=  -243.52  rnd z=  -0.41  sd=1532
+A=     544  mu z=  -1.18  nu z=  -247.89  rnd z=  -1.11  sd=1441
+A=    1088  mu z=  -2.98  nu z=  -246.55  rnd z=  -0.27  sd=1294
+A=    2176  mu z=  -0.53  nu z=  -232.33  rnd z=  +0.01  sd=1163
+A=    4352  mu z=  -1.29  nu z=  -223.46  rnd z=  -2.33  sd=1016
+A=    8704  mu z=  -0.06  nu z=  -197.10  rnd z=  +0.55  sd=840
+A=   17408  mu z=  +0.33  nu z=  -133.43  rnd z=  +1.04  sd=534
+A=   34816  mu z=  -0.13  nu z=    -9.91  rnd z=  -0.13  sd=43
+
+(3) K_{aa'} = sum_b F(ab)F(a'b), a,a' in [A,2A), ab<N/2; z = K/sqrt(n)
+A=   64 B=  78125 mu       valid-pair z: mean=-0.022 rms=1.060 max|z|=3.65 sigma1/sqrt(B)=0.60 rowsum|K|/(A sqrt(n)) =0.846
+A=   64 B=  78125 nu_fake  valid-pair z: mean=-0.022 rms=1.060 max|z|=3.65 sigma1/sqrt(B)=0.60 rowsum|K|/(A sqrt(n)) =0.846
+A=   64 B=  78125 random   valid-pair z: mean=-0.117 rms=0.998 max|z|=2.94 sigma1/sqrt(B)=0.60 rowsum|K|/(A sqrt(n)) =0.793
+A=  300 B=  16666 mu       valid-pair z: mean=+0.003 rms=0.995 max|z|=4.15 sigma1/sqrt(B)=0.61 rowsum|K|/(A sqrt(n)) =0.792
+A=  300 B=  16666 nu_fake  valid-pair z: mean=+0.668 rms=3.196 max|z|=24.62 sigma1/sqrt(B)=1.03 rowsum|K|/(A sqrt(n)) =1.556
+A=  300 B=  16666 random   valid-pair z: mean=-0.002 rms=0.996 max|z|=4.15 sigma1/sqrt(B)=0.60 rowsum|K|/(A sqrt(n)) =0.794
+A= 2000 B=   2500 mu       valid-pair z: mean=-0.001 rms=0.999 max|z|=4.81 sigma1/sqrt(B)=0.89 rowsum|K|/(A sqrt(n)) =0.797
+A= 2000 B=   2500 nu_fake  valid-pair z: mean=+0.203 rms=1.720 max|z|=21.70 sigma1/sqrt(B)=2.21 rowsum|K|/(A sqrt(n)) =1.098
+A= 2000 B=   2500 random   valid-pair z: mean=+0.002 rms=1.001 max|z|=4.68 sigma1/sqrt(B)=0.89 rowsum|K|/(A sqrt(n)) =0.798
+done 19.6s

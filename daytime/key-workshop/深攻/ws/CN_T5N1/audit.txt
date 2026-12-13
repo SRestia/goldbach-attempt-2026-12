@@ -1,0 +1,42 @@
+﻿HB max errors 1.9539925233402755e-14 0
+N z Y M 60000 10 245 9600.520996902516
+prime, rough Lambda, U-left, dual, half-left, HA2(z), Selberg, reflected, V -0.1040911 -0.1048753 -0.1224095 1.9868349 -0.0333099 2.4489556 -0.0120827 0.0154158 0.9346878
+theta I II abs-merged abs-by-s,t abs-raw AB>=N can-use-1 central gcd>1 sqfree-II 0.05 -0.1136554 0.0087801 0.6221667 2.9837741 2.9837741 1.7484715 2.7388272 1.8875482 0.0 -0.0136269
+theta I II abs-merged abs-by-s,t abs-raw AB>=N can-use-1 central gcd>1 sqfree-II 0.2 -0.2206033 0.115728 0.283648 1.0651448 1.0651448 0.5597649 0.8782626 0.7696959 0.0 0.0936678
+rho merged/by-s,t/raw, rms-random-row-pair/raw, sample 0.0141122 0.0029426 0.0029426 0.02135030138784122 (15341, 44659, 29, 23, 23, 71, 17, 37, 805069)
+Bprime II-full abs-by-row shadow-II-full changed -0.110252 0.0060949 0.1592964 0.2118186 1
+HB max errors 1.7763568394002505e-14 0
+N z Y M 120000 12 347 18063.045669567375
+prime, rough Lambda, U-left, dual, half-left, HA2(z), Selberg, reflected, V -0.0901302 -0.0893199 -0.1216131 1.9291128 -0.1089668 2.3866615 -0.0016608 0.0093008 0.9474026
+theta I II abs-merged abs-by-s,t abs-raw AB>=N can-use-1 central gcd>1 sqfree-II 0.05 -0.0898395 0.0005196 0.4520935 2.1959302 2.1959302 1.4401023 2.0148543 1.3484788 0.0 -0.0127489
+theta I II abs-merged abs-by-s,t abs-raw AB>=N can-use-1 central gcd>1 sqfree-II 0.2 -0.1858357 0.0965158 0.2029507 0.7595724 0.7595724 0.4649195 0.6185974 0.5606894 0.0 0.0742263
+rho merged/by-s,t/raw, rms-random-row-pair/raw, sample 0.0011493 0.0002366 0.0002366 0.023716230069106326 (30277, 89723, 17, 13, 137, 83, 23, 47, 421889)
+Bprime II-full abs-by-row shadow-II-full changed -0.1118626 0.0090147 0.1325391 0.3667077 4
+HB max errors 2.3092638912203256e-14 0
+N z Y M 240000 13 490 34104.788339939376
+prime, rough Lambda, U-left, dual, half-left, HA2(z), Selberg, reflected, V -0.0371793 -0.0369177 -0.0115639 1.984617 -0.0420024 2.321764 -0.0207595 -0.0031081 0.9762386
+theta I II abs-merged abs-by-s,t abs-raw AB>=N can-use-1 central gcd>1 sqfree-II 0.05 0.0086371 -0.0455547 0.4098527 1.9981882 1.9981882 1.3914988 1.8429721 1.2642536 0.0 -0.0514228
+theta I II abs-merged abs-by-s,t abs-raw AB>=N can-use-1 central gcd>1 sqfree-II 0.2 -0.0990443 0.0621267 0.2038656 0.7380236 0.7380236 0.5009567 0.6109502 0.5112862 0.0 0.0422962
+rho merged/by-s,t/raw, rms-random-row-pair/raw, sample 0.1111491 0.022798 0.022798 0.022079079804558054 (63829, 176171, 71, 29, 31, 241, 17, 43, 8435723)
+Bprime II-full abs-by-row shadow-II-full changed -0.0917711 -0.0148454 0.1255488 0.2525068 5
+HB max errors 4.973799150320701e-14 0
+N z Y M 480000 15 693 64595.379057517086
+prime, rough Lambda, U-left, dual, half-left, HA2(z), Selberg, reflected, V -0.0385439 -0.0384724 -0.01183 2.0659219 -0.04998 2.4684577 -0.013871 -0.0009598 0.9857906
+theta I II abs-merged abs-by-s,t abs-raw AB>=N can-use-1 central gcd>1 sqfree-II 0.05 -0.0782223 0.0397499 0.7303305 3.008515 3.008515 2.1617728 2.7003863 1.906449 0.0 0.0152929
+theta I II abs-merged abs-by-s,t abs-raw AB>=N can-use-1 central gcd>1 sqfree-II 0.2 -0.2118767 0.1734043 0.3244757 0.997768 0.997768 0.6731076 0.7589627 0.7194492 0.0 0.1494368
+rho merged/by-s,t/raw, rms-random-row-pair/raw, sample 0.0544273 0.0132125 0.0132125 0.01788023190182406 (120083, 359917, 23, 23, 227, 997, 19, 19, 10020847)
+Bprime II-full abs-by-row shadow-II-full changed -0.0846258 0.0287757 0.1945897 0.4683628 18
+shadow II certified units of 1e-9 30254075537020 30254075659700
+ungrouped full I II rough Lambda total [-0.11359086  0.02877572 -0.08481514]
+N z Y M 1920000 19 1386 233623.64329694494
+prime, rough Lambda, U-left, dual, half-left, HA2(z), Selberg, reflected, V -0.0234361 -0.0236522 -0.0084186 1.9939667 -0.0031701 2.4391285 -0.0134147 -0.0048625 0.9910207
+theta I II abs-merged abs-by-s,t abs-raw AB>=N can-use-1 central gcd>1 sqfree-II 0.05 -0.0790702 0.055418 0.6906063 2.7849151 2.7849151 2.1090708 2.4726494 1.7016164 0.0 0.0449644
+theta I II abs-merged abs-by-s,t abs-raw AB>=N can-use-1 central gcd>1 sqfree-II 0.2 -0.2132418 0.1895896 0.3170039 0.9319622 0.9319622 0.6638699 0.6906916 0.6560629 0.0 0.172895
+rho merged/by-s,t/raw, rms-random-row-pair/raw, sample 0.0802455 0.0198994 0.0198994 0.01459915844177842 (482693, 1437307, 193, 41, 61, 577, 47, 53, 214592647)
+Bprime II-full abs-by-row shadow-II-full changed -0.0755755 0.0429886 0.1938674 0.6075479 67
+N z Y M 7680000 24 2772 852781.8239724399
+prime, rough Lambda, U-left, dual, half-left, HA2(z), Selberg, reflected, V -0.0140846 -0.0141225 -0.0228911 2.0097763 -0.0108642 2.5670901 -0.0076151 -0.004191 1.0006961
+theta I II abs-merged abs-by-s,t abs-raw AB>=N can-use-1 central gcd>1 sqfree-II 0.05 -0.1368992 0.1227767 1.1919574 3.9674656 3.9674656 3.1284039 3.457364 2.393055 0.0 0.0952896
+theta I II abs-merged abs-by-s,t abs-raw AB>=N can-use-1 central gcd>1 sqfree-II 0.2 -0.3245203 0.3103978 0.5355481 1.3196607 1.3196607 0.9552696 0.9194817 0.8983923 0.0 0.2955787
+rho merged/by-s,t/raw, rms-random-row-pair/raw, sample 0.1030043 0.0309459 0.0309459 0.010731480649008529 (1920563, 5759437, 337, 41, 139, 359, 61, 263, 302578483)
+Bprime II-full abs-by-row shadow-II-full changed -0.0626446 0.0821422 0.3035794 0.9529564 466

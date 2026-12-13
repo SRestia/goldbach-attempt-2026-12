@@ -1,0 +1,702 @@
+[
+  {
+    "N": 65536,
+    "criterion": 0.7402558012088768,
+    "unordered_prime_pairs": 435,
+    "positive_distinct": 6677,
+    "positive_support_size": 15800,
+    "single_distinct": 7614,
+    "table": [
+      {
+        "scale": 1,
+        "Q": 10783,
+        "moduli": 10783,
+        "positive_hits": 4516,
+        "nonprime_rate": 0.4188073819901697,
+        "two_composite_moduli": 4308,
+        "augmented_moduli": 4900,
+        "augmented_rate": 0.4544189928591301,
+        "positive_representations": 11734,
+        "two_composite_representations": 10115,
+        "nonprime_example": {
+          "q": 10791,
+          "x": 5895,
+          "y": 59641,
+          "a": 1170,
+          "b": 20412,
+          "multiple": 2
+        }
+      },
+      {
+        "scale": 4,
+        "Q": 2695,
+        "moduli": 2695,
+        "positive_hits": 2523,
+        "nonprime_rate": 0.9361781076066791,
+        "two_composite_moduli": 2405,
+        "augmented_moduli": 2601,
+        "augmented_rate": 0.9651205936920223,
+        "positive_representations": 17398,
+        "two_composite_representations": 11156,
+        "nonprime_example": {
+          "q": 2695,
+          "x": 299,
+          "y": 65237,
+          "a": 66,
+          "b": 16104,
+          "multiple": 6
+        }
+      },
+      {
+        "scale": 16,
+        "Q": 673,
+        "moduli": 673,
+        "positive_hits": 673,
+        "nonprime_rate": 1.0,
+        "two_composite_moduli": 673,
+        "augmented_moduli": 673,
+        "augmented_rate": 1.0,
+        "positive_representations": 22995,
+        "two_composite_representations": 11839,
+        "nonprime_example": {
+          "q": 673,
+          "x": 45,
+          "y": 65491,
+          "a": 6,
+          "b": 16146,
+          "multiple": 24
+        }
+      }
+    ]
+  },
+  {
+    "N": 262144,
+    "criterion": 0.7294369420864781,
+    "unordered_prime_pairs": 1314,
+    "positive_distinct": 26276,
+    "positive_support_size": 63931,
+    "single_distinct": 29054,
+    "table": [
+      {
+        "scale": 1,
+        "Q": 39488,
+        "moduli": 39488,
+        "positive_hits": 18145,
+        "nonprime_rate": 0.45950668557536467,
+        "two_composite_moduli": 17157,
+        "augmented_moduli": 20534,
+        "augmented_rate": 0.5200060777957861,
+        "positive_representations": 50028,
+        "two_composite_representations": 42591,
+        "nonprime_example": {
+          "q": 39489,
+          "x": 7715,
+          "y": 254429,
+          "a": 1542,
+          "b": 77436,
+          "multiple": 2
+        }
+      },
+      {
+        "scale": 4,
+        "Q": 9872,
+        "moduli": 9872,
+        "positive_hits": 9135,
+        "nonprime_rate": 0.9253444084278768,
+        "two_composite_moduli": 8783,
+        "augmented_moduli": 9510,
+        "augmented_rate": 0.9633306320907618,
+        "positive_representations": 72007,
+        "two_composite_representations": 47902,
+        "nonprime_example": {
+          "q": 9872,
+          "x": 4131,
+          "y": 258013,
+          "a": 648,
+          "b": 88200,
+          "multiple": 9
+        }
+      },
+      {
+        "scale": 16,
+        "Q": 2468,
+        "moduli": 2468,
+        "positive_hits": 2468,
+        "nonprime_rate": 1.0,
+        "two_composite_moduli": 2468,
+        "augmented_moduli": 2468,
+        "augmented_rate": 1.0,
+        "positive_representations": 99297,
+        "two_composite_representations": 55463,
+        "nonprime_example": {
+          "q": 2468,
+          "x": 2071,
+          "y": 260073,
+          "a": 486,
+          "b": 66150,
+          "multiple": 27
+        }
+      }
+    ]
+  },
+  {
+    "N": 1048576,
+    "criterion": 0.7198931943749745,
+    "unordered_prime_pairs": 4239,
+    "positive_distinct": 102629,
+    "positive_support_size": 257337,
+    "single_distinct": 111268,
+    "table": [
+      {
+        "scale": 1,
+        "Q": 145951,
+        "moduli": 145951,
+        "positive_hits": 69343,
+        "nonprime_rate": 0.4751115100273379,
+        "two_composite_moduli": 65966,
+        "augmented_moduli": 81051,
+        "augmented_rate": 0.5553302135648266,
+        "positive_representations": 203442,
+        "two_composite_representations": 172210,
+        "nonprime_example": {
+          "q": 145953,
+          "x": 155831,
+          "y": 892745,
+          "a": 35958,
+          "b": 255948,
+          "multiple": 2
+        }
+      },
+      {
+        "scale": 4,
+        "Q": 36487,
+        "moduli": 36487,
+        "positive_hits": 33980,
+        "nonprime_rate": 0.931290596650862,
+        "two_composite_moduli": 33117,
+        "augmented_moduli": 35215,
+        "augmented_rate": 0.9651382684243703,
+        "positive_representations": 312652,
+        "two_composite_representations": 218400,
+        "nonprime_example": {
+          "q": 36487,
+          "x": 130857,
+          "y": 917719,
+          "a": 32058,
+          "b": 296325,
+          "multiple": 9
+        }
+      },
+      {
+        "scale": 16,
+        "Q": 9121,
+        "moduli": 9121,
+        "positive_hits": 9121,
+        "nonprime_rate": 1.0,
+        "two_composite_moduli": 9121,
+        "augmented_moduli": 9121,
+        "augmented_rate": 1.0,
+        "positive_representations": 432768,
+        "two_composite_representations": 257853,
+        "nonprime_example": {
+          "q": 9121,
+          "x": 63881,
+          "y": 984695,
+          "a": 15813,
+          "b": 285180,
+          "multiple": 33
+        }
+      }
+    ]
+  },
+  {
+    "N": 4194300,
+    "criterion": 0.7113674440134697,
+    "unordered_prime_pairs": 43173,
+    "positive_distinct": 366096,
+    "positive_support_size": 1004289,
+    "single_distinct": 427331,
+    "table": [
+      {
+        "scale": 1,
+        "Q": 543529,
+        "moduli": 543529,
+        "positive_hits": 246948,
+        "nonprime_rate": 0.45434190263996954,
+        "two_composite_moduli": 228563,
+        "augmented_moduli": 298367,
+        "augmented_rate": 0.5489440305853046,
+        "positive_representations": 851288,
+        "two_composite_representations": 739567,
+        "nonprime_example": {
+          "q": 543534,
+          "x": 1992621,
+          "y": 2201679,
+          "a": 539616,
+          "b": 547452,
+          "multiple": 2
+        }
+      },
+      {
+        "scale": 4,
+        "Q": 135882,
+        "moduli": 135882,
+        "positive_hits": 128602,
+        "nonprime_rate": 0.9464241032660691,
+        "two_composite_moduli": 126699,
+        "augmented_moduli": 132112,
+        "augmented_rate": 0.9722553391913572,
+        "positive_representations": 1466269,
+        "two_composite_representations": 1181880,
+        "nonprime_example": {
+          "q": 135882,
+          "x": 58995,
+          "y": 4135305,
+          "a": 12474,
+          "b": 938700,
+          "multiple": 7
+        }
+      },
+      {
+        "scale": 16,
+        "Q": 33970,
+        "moduli": 33970,
+        "positive_hits": 33970,
+        "nonprime_rate": 1.0,
+        "two_composite_moduli": 33970,
+        "augmented_moduli": 33970,
+        "augmented_rate": 1.0,
+        "positive_representations": 1904773,
+        "two_composite_representations": 1405138,
+        "nonprime_example": {
+          "q": 33970,
+          "x": 40997,
+          "y": 4153303,
+          "a": 9315,
+          "b": 1213605,
+          "multiple": 36
+        }
+      }
+    ]
+  },
+  {
+    "N": 4194302,
+    "criterion": 0.7113674412329482,
+    "unordered_prime_pairs": 16589,
+    "positive_distinct": 409540,
+    "positive_support_size": 1030874,
+    "single_distinct": 427331,
+    "table": [
+      {
+        "scale": 1,
+        "Q": 543530,
+        "moduli": 543530,
+        "positive_hits": 259784,
+        "nonprime_rate": 0.47795705848803194,
+        "two_composite_moduli": 239004,
+        "augmented_moduli": 309914,
+        "augmented_rate": 0.5701874781520799,
+        "positive_representations": 801996,
+        "two_composite_representations": 678972,
+        "nonprime_example": {
+          "q": 543530,
+          "x": 984715,
+          "y": 3209587,
+          "a": 285840,
+          "b": 801220,
+          "multiple": 2
+        }
+      },
+      {
+        "scale": 4,
+        "Q": 135882,
+        "moduli": 135882,
+        "positive_hits": 129152,
+        "nonprime_rate": 0.9504717328270117,
+        "two_composite_moduli": 127024,
+        "augmented_moduli": 132525,
+        "augmented_rate": 0.9752947410253013,
+        "positive_representations": 1418922,
+        "two_composite_representations": 1078701,
+        "nonprime_example": {
+          "q": 135882,
+          "x": 155729,
+          "y": 4038573,
+          "a": 33369,
+          "b": 917805,
+          "multiple": 7
+        }
+      },
+      {
+        "scale": 16,
+        "Q": 33970,
+        "moduli": 33970,
+        "positive_hits": 33970,
+        "nonprime_rate": 1.0,
+        "two_composite_moduli": 33970,
+        "augmented_moduli": 33970,
+        "augmented_rate": 1.0,
+        "positive_representations": 1874653,
+        "two_composite_representations": 1236206,
+        "nonprime_example": {
+          "q": 33970,
+          "x": 16165,
+          "y": 4178137,
+          "a": 4680,
+          "b": 1523970,
+          "multiple": 45
+        }
+      }
+    ]
+  },
+  {
+    "N": 4194304,
+    "criterion": 0.7113674384524279,
+    "unordered_prime_pairs": 13705,
+    "positive_distinct": 403590,
+    "positive_support_size": 1033758,
+    "single_distinct": 427332,
+    "table": [
+      {
+        "scale": 1,
+        "Q": 543530,
+        "moduli": 543530,
+        "positive_hits": 260652,
+        "nonprime_rate": 0.4795540264566813,
+        "two_composite_moduli": 248310,
+        "augmented_moduli": 311850,
+        "augmented_rate": 0.5737493790591136,
+        "positive_representations": 807127,
+        "two_composite_representations": 680504,
+        "nonprime_example": {
+          "q": 543531,
+          "x": 82537,
+          "y": 4111767,
+          "a": 24462,
+          "b": 1062600,
+          "multiple": 2
+        }
+      },
+      {
+        "scale": 4,
+        "Q": 135882,
+        "moduli": 135882,
+        "positive_hits": 129092,
+        "nonprime_rate": 0.9500301732385452,
+        "two_composite_moduli": 127076,
+        "augmented_moduli": 132390,
+        "augmented_rate": 0.9743012319512518,
+        "positive_representations": 1371023,
+        "two_composite_representations": 1002977,
+        "nonprime_example": {
+          "q": 135882,
+          "x": 141805,
+          "y": 4052499,
+          "a": 41886,
+          "b": 1045170,
+          "multiple": 8
+        }
+      },
+      {
+        "scale": 16,
+        "Q": 33970,
+        "moduli": 33970,
+        "positive_hits": 33970,
+        "nonprime_rate": 1.0,
+        "two_composite_moduli": 33970,
+        "augmented_moduli": 33970,
+        "augmented_rate": 1.0,
+        "positive_representations": 1849744,
+        "two_composite_representations": 1163868,
+        "nonprime_example": {
+          "q": 33970,
+          "x": 25995,
+          "y": 4168309,
+          "a": 5196,
+          "b": 1013904,
+          "multiple": 30
+        }
+      }
+    ]
+  },
+  {
+    "N": 16777216,
+    "criterion": 0.7036722299344214,
+    "unordered_prime_pairs": 45746,
+    "positive_distinct": 1586210,
+    "positive_support_size": 4146375,
+    "single_distinct": 1645503,
+    "table": [
+      {
+        "scale": 1,
+        "Q": 2036771,
+        "moduli": 2036771,
+        "positive_hits": 961451,
+        "nonprime_rate": 0.47204668566078367,
+        "two_composite_moduli": 921074,
+        "augmented_moduli": 1169472,
+        "augmented_rate": 0.5741794241964364,
+        "positive_representations": 3055748,
+        "two_composite_representations": 2553574,
+        "nonprime_example": {
+          "q": 2036771,
+          "x": 461659,
+          "y": 16315557,
+          "a": 104920,
+          "b": 3968622,
+          "multiple": 2
+        }
+      },
+      {
+        "scale": 4,
+        "Q": 509192,
+        "moduli": 509192,
+        "positive_hits": 493355,
+        "nonprime_rate": 0.9688977831544879,
+        "two_composite_moduli": 490056,
+        "augmented_moduli": 501115,
+        "augmented_rate": 0.9841376141023426,
+        "positive_representations": 5893073,
+        "two_composite_representations": 4441904,
+        "nonprime_example": {
+          "q": 509192,
+          "x": 1802061,
+          "y": 14975155,
+          "a": 435780,
+          "b": 4146948,
+          "multiple": 9
+        }
+      },
+      {
+        "scale": 16,
+        "Q": 127298,
+        "moduli": 127298,
+        "positive_hits": 127298,
+        "nonprime_rate": 1.0,
+        "two_composite_moduli": 127298,
+        "augmented_moduli": 127298,
+        "augmented_rate": 1.0,
+        "positive_representations": 7769698,
+        "two_composite_representations": 5050015,
+        "nonprime_example": {
+          "q": 127298,
+          "x": 628745,
+          "y": 16148471,
+          "a": 190848,
+          "b": 4009986,
+          "multiple": 33
+        }
+      }
+    ]
+  },
+  {
+    "N": 20000000,
+    "criterion": 0.7027486537798537,
+    "unordered_prime_pairs": 70730,
+    "positive_distinct": 1874598,
+    "positive_support_size": 4926890,
+    "single_distinct": 1952817,
+    "table": [
+      {
+        "scale": 1,
+        "Q": 2408963,
+        "moduli": 2408963,
+        "positive_hits": 1125988,
+        "nonprime_rate": 0.46741606243018263,
+        "two_composite_moduli": 1051140,
+        "augmented_moduli": 1376553,
+        "augmented_rate": 0.5714296981730314,
+        "positive_representations": 3689463,
+        "two_composite_representations": 3110004,
+        "nonprime_example": {
+          "q": 2408963,
+          "x": 1989183,
+          "y": 18010817,
+          "a": 426249,
+          "b": 6800640,
+          "multiple": 3
+        }
+      },
+      {
+        "scale": 4,
+        "Q": 602240,
+        "moduli": 602240,
+        "positive_hits": 572624,
+        "nonprime_rate": 0.9508235919234856,
+        "two_composite_moduli": 565800,
+        "augmented_moduli": 587079,
+        "augmented_rate": 0.9748256509032943,
+        "positive_representations": 7260924,
+        "two_composite_representations": 5719374,
+        "nonprime_example": {
+          "q": 602240,
+          "x": 684825,
+          "y": 19315175,
+          "a": 152460,
+          "b": 5267700,
+          "multiple": 9
+        }
+      },
+      {
+        "scale": 16,
+        "Q": 150560,
+        "moduli": 150560,
+        "positive_hits": 150558,
+        "nonprime_rate": 0.9999867162592986,
+        "two_composite_moduli": 150558,
+        "augmented_moduli": 150560,
+        "augmented_rate": 1.0,
+        "positive_representations": 9414622,
+        "two_composite_representations": 6546792,
+        "nonprime_example": {
+          "q": 150560,
+          "x": 273403,
+          "y": 19726597,
+          "a": 63090,
+          "b": 6712110,
+          "multiple": 45
+        }
+      }
+    ]
+  },
+  {
+    "N": 20000002,
+    "criterion": 0.7027486532573249,
+    "unordered_prime_pairs": 59010,
+    "positive_distinct": 1857545,
+    "positive_support_size": 4938611,
+    "single_distinct": 1952817,
+    "table": [
+      {
+        "scale": 1,
+        "Q": 2408963,
+        "moduli": 2408963,
+        "positive_hits": 1097268,
+        "nonprime_rate": 0.45549391999794103,
+        "two_composite_moduli": 1046963,
+        "augmented_moduli": 1348319,
+        "augmented_rate": 0.5597093023014468,
+        "positive_representations": 3609119,
+        "two_composite_representations": 3021449,
+        "nonprime_example": {
+          "q": 2408964,
+          "x": 957159,
+          "y": 19042843,
+          "a": 205092,
+          "b": 7021800,
+          "multiple": 3
+        }
+      },
+      {
+        "scale": 4,
+        "Q": 602240,
+        "moduli": 602240,
+        "positive_hits": 581054,
+        "nonprime_rate": 0.9648213336875664,
+        "two_composite_moduli": 576082,
+        "augmented_moduli": 591115,
+        "augmented_rate": 0.9815272980871413,
+        "positive_representations": 7294834,
+        "two_composite_representations": 5618083,
+        "nonprime_example": {
+          "q": 602240,
+          "x": 915217,
+          "y": 19084785,
+          "a": 227920,
+          "b": 4590000,
+          "multiple": 8
+        }
+      },
+      {
+        "scale": 16,
+        "Q": 150560,
+        "moduli": 150560,
+        "positive_hits": 150560,
+        "nonprime_rate": 1.0,
+        "two_composite_moduli": 150560,
+        "augmented_moduli": 150560,
+        "augmented_rate": 1.0,
+        "positive_representations": 9599773,
+        "two_composite_representations": 6490687,
+        "nonprime_example": {
+          "q": 150560,
+          "x": 54417,
+          "y": 19945585,
+          "a": 13440,
+          "b": 6310080,
+          "multiple": 42
+        }
+      }
+    ]
+  },
+  {
+    "N": 33554432,
+    "criterion": 0.7000907125092182,
+    "unordered_prime_pairs": 83467,
+    "positive_distinct": 3256623,
+    "positive_support_size": 8302075,
+    "single_distinct": 3233086,
+    "table": [
+      {
+        "scale": 1,
+        "Q": 3950715,
+        "moduli": 3950715,
+        "positive_hits": 1920711,
+        "nonprime_rate": 0.4861679468146905,
+        "two_composite_moduli": 1805495,
+        "augmented_moduli": 2324213,
+        "augmented_rate": 0.588301864346074,
+        "positive_representations": 6067603,
+        "two_composite_representations": 5072604,
+        "nonprime_example": {
+          "q": 3950715,
+          "x": 1218359,
+          "y": 32336073,
+          "a": 303630,
+          "b": 7597800,
+          "multiple": 2
+        }
+      },
+      {
+        "scale": 4,
+        "Q": 987678,
+        "moduli": 987678,
+        "positive_hits": 948568,
+        "nonprime_rate": 0.9604020743602673,
+        "two_composite_moduli": 940541,
+        "augmented_moduli": 967703,
+        "augmented_rate": 0.9797757973752579,
+        "positive_representations": 12242228,
+        "two_composite_representations": 9471068,
+        "nonprime_example": {
+          "q": 987678,
+          "x": 123913,
+          "y": 33430519,
+          "a": 42336,
+          "b": 11809800,
+          "multiple": 12
+        }
+      },
+      {
+        "scale": 16,
+        "Q": 246919,
+        "moduli": 246919,
+        "positive_hits": 246919,
+        "nonprime_rate": 1.0,
+        "two_composite_moduli": 246919,
+        "augmented_moduli": 246919,
+        "augmented_rate": 1.0,
+        "positive_representations": 15987129,
+        "two_composite_representations": 10702615,
+        "nonprime_example": {
+          "q": 246919,
+          "x": 452899,
+          "y": 33101533,
+          "a": 112816,
+          "b": 7788592,
+          "multiple": 32
+        }
+      }
+    ]
+  }
+]

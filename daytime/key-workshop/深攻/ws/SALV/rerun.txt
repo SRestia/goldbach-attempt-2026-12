@@ -1,0 +1,71 @@
+﻿
+--- NW01 ---
+=== KEY 1: Rough-Number Generating Function P_n(z) ===
+n= 100000, y=19, u=3, r=0.910, G11= 1618 | P(-r)/(r^2 G11): True=+0.073, Shadow=-0.927, U=-0.912, Ubar=-0.943, Avg(U,Ubar)=-0.927, 1+lam=-0.504, 1-ll=-2.852 | DFT: true=1618.0, U=0.0, max|dP|/(r^2 G11)=1.008
+n= 100000, y=31, u=3, r=0.910, G11= 1616 | P(-r)/(r^2 G11): True=+0.172, Shadow=-0.828, U=-0.836, Ubar=-0.820, Avg(U,Ubar)=-0.828, 1+lam=-0.546, 1-ll=-2.223 | DFT: true=1616.0, U=0.0, max|dP|/(r^2 G11)=1.008
+n= 500000, y=19, u=4, r=0.721, G11= 6104 | P(-r)/(r^2 G11): True=+0.143, Shadow=-0.857, U=-0.867, Ubar=-0.848, Avg(U,Ubar)=-0.857, 1+lam=-0.484, 1-ll=-2.865 | DFT: true=6104.0, U=-0.0, max|dP|/(r^2 G11)=1.010
+n= 500000, y=31, u=3, r=0.910, G11= 6102 | P(-r)/(r^2 G11): True=+0.094, Shadow=-0.906, U=-0.897, Ubar=-0.914, Avg(U,Ubar)=-0.906, 1+lam=-0.442, 1-ll=-2.977 | DFT: true=6102.0, U=0.0, max|dP|/(r^2 G11)=1.014
+n= 500000, y=53, u=3, r=0.910, G11= 6100 | P(-r)/(r^2 G11): True=+0.172, Shadow=-0.828, U=-0.802, Ubar=-0.853, Avg(U,Ubar)=-0.828, 1+lam=-0.511, 1-ll=-2.313 | DFT: true=6100.0, U=0.0, max|dP|/(r^2 G11)=1.027
+n=1000000, y=19, u=4, r=0.721, G11=10802 | P(-r)/(r^2 G11): True=+0.099, Shadow=-0.901, U=-0.890, Ubar=-0.912, Avg(U,Ubar)=-0.901, 1+lam=-0.483, 1-ll=-3.220 | DFT: true=10802.0, U=-0.0, max|dP|/(r^2 G11)=1.017
+n=1000000, y=31, u=4, r=0.721, G11=10802 | P(-r)/(r^2 G11): True=+0.155, Shadow=-0.845, U=-0.841, Ubar=-0.849, Avg(U,Ubar)=-0.845, 1+lam=-0.489, 1-ll=-2.640 | DFT: true=10802.0, U=-0.0, max|dP|/(r^2 G11)=1.011
+n=1000000, y=53, u=3, r=0.910, G11=10798 | P(-r)/(r^2 G11): True=+0.122, Shadow=-0.878, U=-0.862, Ubar=-0.894, Avg(U,Ubar)=-0.878, 1+lam=-0.460, 1-ll=-2.671 | DFT: true=10798.0, U=0.0, max|dP|/(r^2 G11)=1.012
+
+=== KEY 2: Minor-Arc Reflection Asymmetry E_min(w; Q) ===
+n=65536, Q=16, major_arc_frac=0.0402, G(n)=870, HL_pred=703.5
+  Primes 1_P            : R_w(n)=  870.0 | E_maj=  855.4 | E_min=   +14.6 | L2_min=  3761.4 | cos_bias=+0.00389 | int_disc=   0.0
+  U-model 2*1_U         : R_w(n)=   -0.0 | E_maj=  811.7 | E_min=  -811.7 | L2_min=  9995.4 | cos_bias=-0.08121 | int_disc=  41.0
+  Shadow w_half         : R_w(n)=    0.0 | E_maj=  824.0 | E_min=  -824.0 | L2_min=  4600.0 | cos_bias=-0.17913 | int_disc=   1.0
+  Refl (1+lam(n-p))1_P  : R_w(n)=   -0.0 | E_maj=  752.5 | E_min=  -752.5 | L2_min=  9966.5 | cos_bias=-0.07550 | int_disc= 103.0
+
+=== KEY 2: Minor-Arc Reflection Asymmetry E_min(w; Q) ===
+n=262144, Q=22, major_arc_frac=0.0257, G(n)=2628, HL_pred=2223.4
+  Primes 1_P            : R_w(n)= 2628.0 | E_maj= 2611.5 | E_min=   +16.5 | L2_min= 13841.4 | cos_bias=+0.00120 | int_disc=   0.0
+  U-model 2*1_U         : R_w(n)=   -0.0 | E_maj= 2511.8 | E_min= -2511.8 | L2_min= 36155.1 | cos_bias=-0.06947 | int_disc=  40.0
+  Shadow w_half         : R_w(n)=   -0.0 | E_maj= 2541.1 | E_min= -2541.1 | L2_min= 16399.1 | cos_bias=-0.15495 | int_disc=   1.0
+  Refl (1+lam(n-p))1_P  : R_w(n)=   -0.0 | E_maj= 2511.9 | E_min= -2511.9 | L2_min= 36322.2 | cos_bias=-0.06915 | int_disc= 222.0
+
+--- T3N ---
+N=2000000, L=14.5087, z=19, z0=45, u=L/log(z)=4.927
+S(N)=1.7604, M=121336.62, V(z0)=0.1417
+k | W_true/M | W_ha2/M | W_refl/M | W_unif/M
+1 |   1.0198 |   0.0000 |   0.0000 |   0.5805
+2 |   1.2246 |   2.4458 |   2.4492 |   0.6856
+3 |   0.2330 |   0.0000 |   0.0000 |   0.1284
+4 |   0.0019 |   0.0028 |   0.0039 |   0.0006
+
+y          | P_true/M          | P_ha2/M           | (P_ha2-P_true)/M  | P_refl/M
+     -1.00 |           -0.0263 |           +2.4486 |           +2.4749 |           +2.4531
+     +0.50 |           +0.8453 |           +0.6116 |           -0.2337 |           +0.6125
+     +1.00 |           +2.4794 |           +2.4486 |           -0.0307 |           +2.4531
+     +1.50 |           +5.0814 |           +5.5173 |           +0.4359 |           +5.5304
+     +2.00 |           +8.8334 |           +9.8280 |           +0.9946 |           +9.8591
++0.00+1.00i |  -1.2226+0.7868i |  -2.4430+0.0000i |   1.4520          |  -2.4453+0.0000i
++0.50+0.87i |  -0.3364+1.9420i |  -1.2243+2.1157i |   0.9047          |  -1.2265+2.1177i
+
+P'(1)/M: true=4.1759, ha2=4.9028 (diff=+0.7270), refl=4.9140 (diff=+0.7381)
+
+--- T3N1 ---
+N=1000000, L=13.816, z_formula=17
+[Idea 1, z=17] True fz: S2=4.362, lam1=0.02346 | HA2(K+): S2=0.998, lam1=0.59671 | log(U)=5.991, 1.6logL=4.201
+[Idea 2, z=17, D=60 (|D|=13,|B|=823)] True: KL=0.2590, chi2=0.3743, B/Z=-0.2314 | HA2: KL=0.2005, chi2=0.2593, B/Z=-0.7070
+[Idea 2, z=17, D=200 (|D|=32,|B|=559)] True: KL=0.1067, chi2=0.1724, B/Z=-0.3779 | HA2: KL=0.0866, chi2=0.1193, B/Z=-0.6993
+[Idea 1, z=50] True fz: S2=4.369, lam1=0.02429 | HA2(K+): S2=1.499, lam1=0.46227 | log(U)=5.991, 1.6logL=4.201
+[Idea 2, z=50, D=60 (|D|=13,|B|=632)] True: KL=0.2592, chi2=0.3800, B/Z=-0.6333 | HA2: KL=0.1741, chi2=0.1997, B/Z=-0.9794
+[Idea 2, z=50, D=200 (|D|=32,|B|=401)] True: KL=0.1158, chi2=0.1877, B/Z=-0.9639 | HA2: KL=0.0161, chi2=0.0162, B/Z=-1.0000
+
+--- T3N2 ---
+N=200000, L=12.206, z=13
+qs: [3, 7, 11, 13, 17, 19]
+M=14422.59, P_N=14882.88, B0z(N)=-451.75 (ratio -0.0313), T0z(N)=16977.13 (ratio 1.1771)
+
+--- T3N3 ---
+N=2000000, z=19, w0=19, z1=45, |A|=97, |C|=202, pairs=14064, off_unsigned=2.44e+09
+  True primes (const-centered): off/unsigned = +0.51611, (off/uns)^(1/4) = 0.8476
+  True primes (w0-sieve cent.): off/unsigned = +0.00078, (off/uns)^(1/4) = 0.1672
+  Reflection  (w0-sieve cent.): off/unsigned = +0.84745, (off/uns)^(1/4) = 0.9595
+  HA2 shadow  (b_r centered)  : off/unsigned = +0.99836, (off/uns)^(1/4) = 0.9996
+N=5000000, z=23, w0=23, z1=50, |A|=156, |C|=321, pairs=32402, off_unsigned=1.24e+10
+  True primes (const-centered): off/unsigned = +0.51005, (off/uns)^(1/4) = 0.8451
+  True primes (w0-sieve cent.): off/unsigned = -0.00094, (off/uns)^(1/4) = 0.1753
+  Reflection  (w0-sieve cent.): off/unsigned = +0.89382, (off/uns)^(1/4) = 0.9723
+  HA2 shadow  (b_r centered)  : off/unsigned = +1.01386, (off/uns)^(1/4) = 1.0034

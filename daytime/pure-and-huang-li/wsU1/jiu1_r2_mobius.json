@@ -1,0 +1,178 @@
+[
+  {
+    "N": 10000,
+    "D": 98,
+    "Z": 10280,
+    "min_long_length": 2,
+    "R": 254,
+    "prime_log": 16743.136805576993,
+    "weighted_total": 16855.213722554065,
+    "known": 18243.614630235472,
+    "tail_by_convolution": -1388.400907681403,
+    "central": 0.0,
+    "short": -15.168881449247461,
+    "long": -1373.2320262321557,
+    "factorization_counts": [
+      103,
+      612,
+      135916
+    ],
+    "long_rows": 3031,
+    "long_sum_of_squares": 54208,
+    "max_identity_error": 4.320099833421409e-12
+  },
+  {
+    "N": 30030,
+    "D": 169,
+    "Z": 30973,
+    "min_long_length": 2,
+    "R": 1810,
+    "prime_log": 154349.47145280044,
+    "weighted_total": 156342.3531612488,
+    "known": 138086.41031408432,
+    "tail_by_convolution": 18255.942847164482,
+    "central": -81.97190227706648,
+    "short": 3024.613646639845,
+    "long": 15313.301102801703,
+    "factorization_counts": [
+      130,
+      1934,
+      682173
+    ],
+    "long_rows": 10248,
+    "long_sum_of_squares": 2429867,
+    "max_identity_error": 1.8189894035458565e-11
+  },
+  {
+    "N": 65536,
+    "D": 250,
+    "Z": 67753,
+    "min_long_length": 2,
+    "R": 870,
+    "prime_log": 87126.52261063599,
+    "weighted_total": 87237.34726882442,
+    "known": 86759.21561935043,
+    "tail_by_convolution": 478.1316494739931,
+    "central": -261.1520119636793,
+    "short": -492.93461171230496,
+    "long": 1232.2182731499781,
+    "factorization_counts": [
+      439,
+      4044,
+      1354888
+    ],
+    "long_rows": 19764,
+    "long_sum_of_squares": 559544,
+    "max_identity_error": 5.4569682106375694e-12
+  },
+  {
+    "N": 100000,
+    "D": 309,
+    "Z": 103514,
+    "min_long_length": 2,
+    "R": 1620,
+    "prime_log": 176154.32529638364,
+    "weighted_total": 176573.64981384546,
+    "known": 181318.97365487975,
+    "tail_by_convolution": -4745.3238410342565,
+    "central": -757.9687923901718,
+    "short": -82.87630835378756,
+    "long": -3904.478740290298,
+    "factorization_counts": [
+      420,
+      6304,
+      2612485
+    ],
+    "long_rows": 31956,
+    "long_sum_of_squares": 779460,
+    "max_identity_error": 3.2741809263825417e-11
+  },
+  {
+    "N": 120120,
+    "D": 338,
+    "Z": 124409,
+    "min_long_length": 2,
+    "R": 5418,
+    "prime_log": 609929.42504146,
+    "weighted_total": 613630.0111464444,
+    "known": 557742.99590813,
+    "tail_by_convolution": 55887.01523831451,
+    "central": -595.0009977514201,
+    "short": 5654.133395116601,
+    "long": 50827.88284094933,
+    "factorization_counts": [
+      812,
+      7878,
+      4595744
+    ],
+    "long_rows": 45022,
+    "long_sum_of_squares": 24751423,
+    "max_identity_error": 1.0913936421275139e-10
+  },
+  {
+    "N": 200048,
+    "D": 436,
+    "Z": 207509,
+    "min_long_length": 2,
+    "R": 2128,
+    "prime_log": 263290.7528596994,
+    "weighted_total": 265585.2745548604,
+    "known": 257839.24398932877,
+    "tail_by_convolution": 7746.03056553163,
+    "central": -432.41673650965726,
+    "short": 615.3448475433906,
+    "long": 7563.102454497893,
+    "factorization_counts": [
+      818,
+      12504,
+      5318803
+    ],
+    "long_rows": 60970,
+    "long_sum_of_squares": 2108018,
+    "max_identity_error": 3.2741809263825417e-11
+  },
+  {
+    "N": 400024,
+    "D": 616,
+    "Z": 415807,
+    "min_long_length": 2,
+    "R": 3858,
+    "prime_log": 539709.3039335909,
+    "weighted_total": 540118.8038615831,
+    "known": 543832.9790821576,
+    "tail_by_convolution": -3714.1752205745534,
+    "central": -831.4415266133115,
+    "short": 373.1895903056841,
+    "long": -3255.923284266924,
+    "factorization_counts": [
+      1846,
+      24738,
+      12168939
+    ],
+    "long_rows": 122789,
+    "long_sum_of_squares": 4404382,
+    "max_identity_error": 6.821210263296962e-11
+  },
+  {
+    "N": 1000000,
+    "D": 972,
+    "Z": 1042317,
+    "min_long_length": 2,
+    "R": 10804,
+    "prime_log": 1756441.8442655688,
+    "weighted_total": 1756567.536732241,
+    "known": 1779219.1104334593,
+    "tail_by_convolution": -22651.573701218036,
+    "central": -2150.981951033527,
+    "short": 1994.0156106135018,
+    "long": -22494.607360797996,
+    "factorization_counts": [
+      7749,
+      62110,
+      42770488
+    ],
+    "long_rows": 326336,
+    "long_sum_of_squares": 12786112,
+    "max_identity_error": 2.000888343900442e-10
+  }
+]

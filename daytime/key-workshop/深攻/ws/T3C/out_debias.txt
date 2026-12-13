@@ -1,0 +1,30 @@
+N=20000000 u=L/log z=5.02 global mean of mu on rough sqfree r: -0.00541
+A=     272 raw z= -2.16  predicted-from-mean z= -0.99  debiased z= -1.17
+A=     544 raw z= -0.80  predicted-from-mean z= -1.00  debiased z= +0.19
+A=    1088 raw z= -0.38  predicted-from-mean z= -0.97  debiased z= +0.59
+A=    2176 raw z= -3.52  predicted-from-mean z= -0.96  debiased z= -2.57
+A=    4352 raw z= -0.81  predicted-from-mean z= -0.93  debiased z= +0.12
+A=    8704 raw z= -2.56  predicted-from-mean z= -0.85  debiased z= -1.71
+A=   17408 raw z= +0.20  predicted-from-mean z= -0.64  debiased z= +0.84
+A=   34816 raw z= +0.91  predicted-from-mean z= -0.06  debiased z= +0.97
+combined debiased z = -0.97
+N=19999998 u=L/log z=5.02 global mean of mu on rough sqfree r: -0.00541
+A=     272 raw z= -1.25  predicted-from-mean z= -1.22  debiased z= -0.04
+A=     544 raw z= -1.75  predicted-from-mean z= -1.21  debiased z= -0.54
+A=    1088 raw z= -2.40  predicted-from-mean z= -1.18  debiased z= -1.23
+A=    2176 raw z= -2.49  predicted-from-mean z= -1.15  debiased z= -1.34
+A=    4352 raw z= -1.01  predicted-from-mean z= -1.13  debiased z= +0.13
+A=    8704 raw z= -0.19  predicted-from-mean z= -1.03  debiased z= +0.85
+A=   17408 raw z= -1.01  predicted-from-mean z= -0.80  debiased z= -0.21
+A=   34816 raw z= -0.77  predicted-from-mean z= -0.08  debiased z= -0.69
+combined debiased z = -1.09
+N=60000000 u=L/log z=5.09 global mean of mu on rough sqfree r: -0.00486
+A=     392 raw z= +0.14  predicted-from-mean z= -2.02  debiased z= +2.15
+A=     784 raw z= -0.78  predicted-from-mean z= -1.98  debiased z= +1.19
+A=    1568 raw z= -3.31  predicted-from-mean z= -1.96  debiased z= -1.35
+A=    3136 raw z= -3.63  predicted-from-mean z= -1.95  debiased z= -1.68
+A=    6272 raw z= -2.79  predicted-from-mean z= -1.87  debiased z= -0.93
+A=   12544 raw z= -1.16  predicted-from-mean z= -1.79  debiased z= +0.63
+A=   25088 raw z= +0.66  predicted-from-mean z= -1.58  debiased z= +2.24
+A=   50176 raw z= -0.43  predicted-from-mean z= -0.74  debiased z= +0.31
+combined debiased z = +0.91

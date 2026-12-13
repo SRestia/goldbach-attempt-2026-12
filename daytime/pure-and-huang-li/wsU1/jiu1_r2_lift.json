@@ -1,0 +1,1203 @@
+{
+  "scope": [
+    "Small exhaustive boxes use modified K,z,w satisfying Y^2/q < z.",
+    "For the small boxes b>=2 is a separate diagnostic. The log-cubed cutoff is never reached.",
+    "Literal boxes enumerate the lifted subfamily only. The determinant restriction fails there.",
+    "All counts are integer. Random expectations are rational. No test of an asymptotic limit."
+  ],
+  "exhaustive": [
+    {
+      "X": 64,
+      "z": 3,
+      "w": 5,
+      "K": 43,
+      "q_range": [
+        5504,
+        22016
+      ],
+      "pair_count": 470,
+      "max_possible_det_quotient": 2,
+      "graph_signatures_checked": 6,
+      "independent_full_pass": true,
+      "by_upper_endpoint": [
+        {
+          "Y": 80,
+          "total_classes": 138128516,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              137223472
+            ],
+            [
+              1,
+              0,
+              801308
+            ],
+            [
+              1,
+              1,
+              103720
+            ],
+            [
+              2,
+              0,
+              12
+            ],
+            [
+              2,
+              1,
+              4
+            ]
+          ],
+          "max_b_example": {
+            "q": 5848,
+            "alpha": 4557,
+            "b": 2,
+            "g": 0,
+            "rows": [
+              [
+                9,
+                77
+              ],
+              [
+                77,
+                9
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 72,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 16,
+          "bad_diagnostic_b_at_least_2": 12,
+          "expected_bad_diagnostic_fair_signs": "7",
+          "parallel_edge_classes": 12
+        },
+        {
+          "Y": 96,
+          "total_classes": 138128516,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              136228770
+            ],
+            [
+              1,
+              0,
+              1634154
+            ],
+            [
+              1,
+              1,
+              264490
+            ],
+            [
+              2,
+              0,
+              848
+            ],
+            [
+              2,
+              1,
+              242
+            ],
+            [
+              2,
+              2,
+              12
+            ]
+          ],
+          "max_b_example": {
+            "q": 5834,
+            "alpha": 5193,
+            "b": 2,
+            "g": 0,
+            "rows": [
+              [
+                9,
+                65
+              ],
+              [
+                91,
+                9
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 72,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 1102,
+          "bad_diagnostic_b_at_least_2": 848,
+          "expected_bad_diagnostic_fair_signs": "847/2",
+          "parallel_edge_classes": 592
+        },
+        {
+          "Y": 112,
+          "total_classes": 138128516,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              135974196
+            ],
+            [
+              1,
+              0,
+              1888016
+            ],
+            [
+              1,
+              1,
+              264420
+            ],
+            [
+              2,
+              0,
+              1560
+            ],
+            [
+              2,
+              1,
+              312
+            ],
+            [
+              2,
+              2,
+              12
+            ]
+          ],
+          "max_b_example": {
+            "q": 5834,
+            "alpha": 5193,
+            "b": 2,
+            "g": 0,
+            "rows": [
+              [
+                9,
+                65
+              ],
+              [
+                91,
+                9
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 72,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 1884,
+          "bad_diagnostic_b_at_least_2": 1560,
+          "expected_bad_diagnostic_fair_signs": "729",
+          "parallel_edge_classes": 1032
+        },
+        {
+          "Y": 128,
+          "total_classes": 138128516,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              134157157
+            ],
+            [
+              1,
+              0,
+              3214220
+            ],
+            [
+              1,
+              1,
+              738806
+            ],
+            [
+              2,
+              0,
+              12268
+            ],
+            [
+              2,
+              1,
+              5586
+            ],
+            [
+              2,
+              2,
+              447
+            ],
+            [
+              3,
+              1,
+              24
+            ],
+            [
+              3,
+              2,
+              8
+            ]
+          ],
+          "max_b_example": {
+            "q": 6782,
+            "alpha": 3027,
+            "b": 3,
+            "g": 1,
+            "rows": [
+              [
+                9,
+                115
+              ],
+              [
+                65,
+                77
+              ],
+              [
+                121,
+                39
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 72,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 18333,
+          "bad_diagnostic_b_at_least_2": 12292,
+          "expected_bad_diagnostic_fair_signs": "6244",
+          "parallel_edge_classes": 6611
+        }
+      ],
+      "lifted_all_even_centers": {
+        "row_copies": 15004,
+        "survivors": 2792,
+        "occupied": 2790,
+        "nonunit": 2664,
+        "nonprimitive": 9548,
+        "multi": 2
+      }
+    },
+    {
+      "X": 128,
+      "z": 5,
+      "w": 7,
+      "K": 52,
+      "q_range": [
+        13312,
+        53248
+      ],
+      "pair_count": 542,
+      "max_possible_det_quotient": 4,
+      "graph_signatures_checked": 6,
+      "independent_full_pass": false,
+      "by_upper_endpoint": [
+        {
+          "Y": 160,
+          "total_classes": 807994458,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              804648238
+            ],
+            [
+              1,
+              0,
+              2942758
+            ],
+            [
+              1,
+              1,
+              403106
+            ],
+            [
+              2,
+              0,
+              273
+            ],
+            [
+              2,
+              1,
+              76
+            ],
+            [
+              2,
+              2,
+              7
+            ]
+          ],
+          "max_b_example": {
+            "q": 13536,
+            "alpha": 11375,
+            "b": 2,
+            "g": 0,
+            "rows": [
+              [
+                25,
+                119
+              ],
+              [
+                119,
+                25
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 115,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 356,
+          "bad_diagnostic_b_at_least_2": 273,
+          "expected_bad_diagnostic_fair_signs": "281/2",
+          "parallel_edge_classes": 206
+        },
+        {
+          "Y": 192,
+          "total_classes": 807994458,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              801845460
+            ],
+            [
+              1,
+              0,
+              4974732
+            ],
+            [
+              1,
+              1,
+              1170986
+            ],
+            [
+              2,
+              0,
+              1976
+            ],
+            [
+              2,
+              1,
+              1172
+            ],
+            [
+              2,
+              2,
+              132
+            ]
+          ],
+          "max_b_example": {
+            "q": 13774,
+            "alpha": 1105,
+            "b": 2,
+            "g": 0,
+            "rows": [
+              [
+                25,
+                77
+              ],
+              [
+                187,
+                25
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 115,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 3280,
+          "bad_diagnostic_b_at_least_2": 1976,
+          "expected_bad_diagnostic_fair_signs": "1083",
+          "parallel_edge_classes": 1052
+        },
+        {
+          "Y": 224,
+          "total_classes": 807994458,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              797103247
+            ],
+            [
+              1,
+              0,
+              8373400
+            ],
+            [
+              1,
+              1,
+              2497138
+            ],
+            [
+              2,
+              0,
+              12018
+            ],
+            [
+              2,
+              1,
+              7774
+            ],
+            [
+              2,
+              2,
+              865
+            ],
+            [
+              3,
+              1,
+              14
+            ],
+            [
+              3,
+              2,
+              2
+            ]
+          ],
+          "max_b_example": {
+            "q": 14328,
+            "alpha": 10895,
+            "b": 3,
+            "g": 1,
+            "rows": [
+              [
+                25,
+                143
+              ],
+              [
+                121,
+                119
+              ],
+              [
+                217,
+                95
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 115,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 20673,
+          "bad_diagnostic_b_at_least_2": 12032,
+          "expected_bad_diagnostic_fair_signs": "6684",
+          "parallel_edge_classes": 6043
+        },
+        {
+          "Y": 256,
+          "total_classes": 807994458,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              793637410
+            ],
+            [
+              1,
+              0,
+              10833288
+            ],
+            [
+              1,
+              1,
+              3477102
+            ],
+            [
+              2,
+              0,
+              25329
+            ],
+            [
+              2,
+              1,
+              18918
+            ],
+            [
+              2,
+              2,
+              2325
+            ],
+            [
+              3,
+              1,
+              74
+            ],
+            [
+              3,
+              2,
+              10
+            ],
+            [
+              3,
+              3,
+              2
+            ]
+          ],
+          "max_b_example": {
+            "q": 14328,
+            "alpha": 10895,
+            "b": 3,
+            "g": 1,
+            "rows": [
+              [
+                25,
+                143
+              ],
+              [
+                121,
+                119
+              ],
+              [
+                217,
+                95
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 115,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 46658,
+          "bad_diagnostic_b_at_least_2": 25403,
+          "expected_bad_diagnostic_fair_signs": "29463/2",
+          "parallel_edge_classes": 12168
+        }
+      ],
+      "lifted_all_even_centers": {
+        "row_copies": 15635,
+        "nonprimitive": 8427,
+        "survivors": 4718,
+        "occupied": 4693,
+        "nonunit": 2490,
+        "multi": 25
+      }
+    },
+    {
+      "X": 256,
+      "z": 11,
+      "w": 17,
+      "K": 47,
+      "q_range": [
+        24064,
+        96256
+      ],
+      "pair_count": 288,
+      "max_possible_det_quotient": 10,
+      "graph_signatures_checked": 6,
+      "independent_full_pass": false,
+      "by_upper_endpoint": [
+        {
+          "Y": 320,
+          "total_classes": 2640290150,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              2637419935
+            ],
+            [
+              1,
+              0,
+              956084
+            ],
+            [
+              1,
+              1,
+              1913834
+            ],
+            [
+              2,
+              0,
+              65
+            ],
+            [
+              2,
+              1,
+              102
+            ],
+            [
+              2,
+              2,
+              130
+            ]
+          ],
+          "max_b_example": {
+            "q": 27102,
+            "alpha": 5377,
+            "b": 2,
+            "g": 2,
+            "rows": [
+              [
+                121,
+                169
+              ],
+              [
+                247,
+                121
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 171,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 297,
+          "bad_diagnostic_b_at_least_2": 65,
+          "expected_bad_diagnostic_fair_signs": "231/2",
+          "parallel_edge_classes": 165
+        },
+        {
+          "Y": 384,
+          "total_classes": 2640290150,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              2633924956
+            ],
+            [
+              1,
+              0,
+              3307994
+            ],
+            [
+              1,
+              1,
+              3054792
+            ],
+            [
+              2,
+              0,
+              938
+            ],
+            [
+              2,
+              1,
+              926
+            ],
+            [
+              2,
+              2,
+              544
+            ]
+          ],
+          "max_b_example": {
+            "q": 27102,
+            "alpha": 5377,
+            "b": 2,
+            "g": 2,
+            "rows": [
+              [
+                121,
+                169
+              ],
+              [
+                247,
+                121
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 171,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 2408,
+          "bad_diagnostic_b_at_least_2": 938,
+          "expected_bad_diagnostic_fair_signs": "788",
+          "parallel_edge_classes": 744
+        },
+        {
+          "Y": 448,
+          "total_classes": 2640290150,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              2629423391
+            ],
+            [
+              1,
+              0,
+              6316392
+            ],
+            [
+              1,
+              1,
+              4541838
+            ],
+            [
+              2,
+              0,
+              3598
+            ],
+            [
+              2,
+              1,
+              3356
+            ],
+            [
+              2,
+              2,
+              1575
+            ]
+          ],
+          "max_b_example": {
+            "q": 24316,
+            "alpha": 11657,
+            "b": 2,
+            "g": 1,
+            "rows": [
+              [
+                121,
+                169
+              ],
+              [
+                169,
+                437
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 171,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 8529,
+          "bad_diagnostic_b_at_least_2": 3598,
+          "expected_bad_diagnostic_fair_signs": "5401/2",
+          "parallel_edge_classes": 2273
+        },
+        {
+          "Y": 512,
+          "total_classes": 2640290150,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              2623640247
+            ],
+            [
+              1,
+              0,
+              9575864
+            ],
+            [
+              1,
+              1,
+              7049542
+            ],
+            [
+              2,
+              0,
+              9278
+            ],
+            [
+              2,
+              1,
+              10228
+            ],
+            [
+              2,
+              2,
+              4982
+            ],
+            [
+              3,
+              0,
+              2
+            ],
+            [
+              3,
+              1,
+              2
+            ],
+            [
+              3,
+              2,
+              4
+            ],
+            [
+              4,
+              0,
+              1
+            ]
+          ],
+          "max_b_example": {
+            "q": 25260,
+            "alpha": 841,
+            "b": 4,
+            "g": 0,
+            "rows": [
+              [
+                361,
+                481
+              ],
+              [
+                391,
+                451
+              ],
+              [
+                451,
+                391
+              ],
+              [
+                481,
+                361
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 171,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 24497,
+          "bad_diagnostic_b_at_least_2": 9283,
+          "expected_bad_diagnostic_fair_signs": "31147/4",
+          "parallel_edge_classes": 6645
+        }
+      ],
+      "lifted_all_even_centers": {
+        "row_copies": 5424,
+        "nonprimitive": 3024,
+        "survivors": 1886,
+        "occupied": 1871,
+        "nonunit": 514,
+        "multi": 15
+      }
+    },
+    {
+      "X": 512,
+      "z": 19,
+      "w": 23,
+      "K": 54,
+      "q_range": [
+        55296,
+        221184
+      ],
+      "pair_count": 162,
+      "max_possible_det_quotient": 18,
+      "graph_signatures_checked": 3,
+      "independent_full_pass": false,
+      "by_upper_endpoint": [
+        {
+          "Y": 640,
+          "total_classes": 13941262904,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              13940381019
+            ],
+            [
+              1,
+              0,
+              881878
+            ],
+            [
+              2,
+              0,
+              7
+            ]
+          ],
+          "max_b_example": {
+            "q": 149520,
+            "alpha": 107689,
+            "b": 2,
+            "g": 0,
+            "rows": [
+              [
+                361,
+                529
+              ],
+              [
+                529,
+                361
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 243,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 7,
+          "bad_diagnostic_b_at_least_2": 7,
+          "expected_bad_diagnostic_fair_signs": "7/2",
+          "parallel_edge_classes": 7
+        },
+        {
+          "Y": 768,
+          "total_classes": 13941262904,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              13938379977
+            ],
+            [
+              1,
+              0,
+              2882812
+            ],
+            [
+              2,
+              0,
+              115
+            ]
+          ],
+          "max_b_example": {
+            "q": 149520,
+            "alpha": 107689,
+            "b": 2,
+            "g": 0,
+            "rows": [
+              [
+                361,
+                529
+              ],
+              [
+                529,
+                361
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 243,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 115,
+          "bad_diagnostic_b_at_least_2": 115,
+          "expected_bad_diagnostic_fair_signs": "115/2",
+          "parallel_edge_classes": 115
+        },
+        {
+          "Y": 896,
+          "total_classes": 13941262904,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              13931107824
+            ],
+            [
+              1,
+              0,
+              9252668
+            ],
+            [
+              1,
+              1,
+              900768
+            ],
+            [
+              2,
+              0,
+              1358
+            ],
+            [
+              2,
+              1,
+              270
+            ],
+            [
+              2,
+              2,
+              16
+            ]
+          ],
+          "max_b_example": {
+            "q": 149520,
+            "alpha": 107689,
+            "b": 2,
+            "g": 0,
+            "rows": [
+              [
+                361,
+                529
+              ],
+              [
+                529,
+                361
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 243,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 1644,
+          "bad_diagnostic_b_at_least_2": 1358,
+          "expected_bad_diagnostic_fair_signs": "661",
+          "parallel_edge_classes": 1000
+        },
+        {
+          "Y": 1024,
+          "total_classes": 13941262904,
+          "histogram_b_g_count": [
+            [
+              0,
+              0,
+              13917691124
+            ],
+            [
+              1,
+              0,
+              19090546
+            ],
+            [
+              1,
+              1,
+              4471610
+            ],
+            [
+              2,
+              0,
+              6231
+            ],
+            [
+              2,
+              1,
+              3064
+            ],
+            [
+              2,
+              2,
+              329
+            ]
+          ],
+          "max_b_example": {
+            "q": 149520,
+            "alpha": 107689,
+            "b": 2,
+            "g": 0,
+            "rows": [
+              [
+                361,
+                529
+              ],
+              [
+                529,
+                361
+              ]
+            ]
+          },
+          "cutoff_log_cubed": 243,
+          "bad_at_log_cubed": 0,
+          "classes_b_at_least_2": 9624,
+          "bad_diagnostic_b_at_least_2": 6231,
+          "expected_bad_diagnostic_fair_signs": "6603/2",
+          "parallel_edge_classes": 3582
+        }
+      ],
+      "lifted_all_even_centers": {
+        "row_copies": 770,
+        "nonprimitive": 660,
+        "survivors": 100,
+        "occupied": 99,
+        "nonunit": 10,
+        "multi": 1
+      }
+    }
+  ],
+  "literal_lift_only": {
+    "X": 33554432,
+    "z": 3,
+    "w": 5,
+    "K": 1,
+    "cutoff_log_cubed": 5204,
+    "centers": [
+      {
+        "N": 33554432,
+        "Y": 41943040,
+        "raw_b": 12816772,
+        "raw_g": 3696084,
+        "raw_fraction": 0.2883786962895181,
+        "primitive_b": 12816772,
+        "primitive_g": 3696084,
+        "primitive_fraction": 0.2883786962895181,
+        "lifted_classes": [
+          {
+            "k": 1,
+            "t": 1,
+            "q": 67108864,
+            "alpha": 33554431,
+            "b": 12816772,
+            "g": 3696084,
+            "same_fraction": 0.2883786962895181,
+            "bad": true,
+            "same_side_counterexample": {
+              "m": 9,
+              "other_m": 15,
+              "gcd": 3,
+              "abs_det_over_q": 3
+            }
+          },
+          {
+            "k": 2,
+            "t": 1,
+            "q": 134217728,
+            "alpha": 33554431,
+            "b": 6408386,
+            "g": 1848042,
+            "same_fraction": 0.2883786962895181,
+            "bad": true,
+            "same_side_counterexample": {
+              "m": 9,
+              "other_m": 21,
+              "gcd": 3,
+              "abs_det_over_q": 3
+            }
+          },
+          {
+            "k": 2,
+            "t": 3,
+            "q": 134217728,
+            "alpha": 100663295,
+            "b": 6408386,
+            "g": 1848042,
+            "same_fraction": 0.2883786962895181,
+            "bad": true,
+            "same_side_counterexample": {
+              "m": 15,
+              "other_m": 27,
+              "gcd": 3,
+              "abs_det_over_q": 3
+            }
+          }
+        ]
+      },
+      {
+        "N": 33554436,
+        "Y": 41943040,
+        "raw_b": 12983890,
+        "raw_g": 12983890,
+        "raw_fraction": 1.0,
+        "primitive_b": 7391484,
+        "primitive_g": 7391484,
+        "primitive_fraction": 1.0,
+        "lifted_classes": [
+          {
+            "k": 1,
+            "t": 1,
+            "q": 67108872,
+            "alpha": 33554435,
+            "b": 7391484,
+            "g": 7391484,
+            "same_fraction": 1.0,
+            "bad": false,
+            "same_side_counterexample": {
+              "m": 25,
+              "other_m": 35,
+              "gcd": 5,
+              "abs_det_over_q": 5
+            }
+          },
+          {
+            "k": 2,
+            "t": 1,
+            "q": 134217744,
+            "alpha": 33554435,
+            "b": 3695742,
+            "g": 3695742,
+            "same_fraction": 1.0,
+            "bad": false,
+            "same_side_counterexample": {
+              "m": 25,
+              "other_m": 85,
+              "gcd": 5,
+              "abs_det_over_q": 15
+            }
+          },
+          {
+            "k": 2,
+            "t": 3,
+            "q": 134217744,
+            "alpha": 100663307,
+            "b": 3695742,
+            "g": 3695742,
+            "same_fraction": 1.0,
+            "bad": false,
+            "same_side_counterexample": {
+              "m": 35,
+              "other_m": 55,
+              "gcd": 5,
+              "abs_det_over_q": 5
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

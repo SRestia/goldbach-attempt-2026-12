@@ -1,0 +1,12 @@
+N=2000002 ks=[15, 21, 33, 39, 51, 57] edges J=421 stars=421
+  S_Y=sum log p=5707.71  S_Z=sum logp logq=61565.79
+  a=-0.5: E[Y_c]-Y=2853.8553 (pred 2853.8553)  E[Z]-Z=-30782.8957 (pred -30782.8957)
+  a=+0.0: E[Y_c]-Y=0.0000 (pred -0.0000)  E[Z]-Z=0.0000 (pred 0.0000)
+  a=+0.5: E[Y_c]-Y=-2853.8553 (pred -2853.8553)  E[Z]-Z=30782.8957 (pred 30782.8957)
+  N in pair-shift table: 0; max ordered same-star pairs at one t: 2
+N=4000000 ks=[15, 21, 33, 39, 51, 57, 69, 87] edges J=779 stars=779
+  S_Y=sum log p=11102.06  S_Z=sum logp logq=123060.07
+  a=-0.5: E[Y_c]-Y=5551.0285 (pred 5551.0285)  E[Z]-Z=-61530.0354 (pred -61530.0354)
+  a=+0.0: E[Y_c]-Y=0.0000 (pred -0.0000)  E[Z]-Z=0.0000 (pred 0.0000)
+  a=+0.5: E[Y_c]-Y=-5551.0285 (pred -5551.0285)  E[Z]-Z=61530.0354 (pred 61530.0354)
+  N in pair-shift table: 0; max ordered same-star pairs at one t: 2

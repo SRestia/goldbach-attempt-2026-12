@@ -1,0 +1,127 @@
+{
+  "identity_limit": 65536,
+  "tests": [
+    {
+      "W": 1001,
+      "A": 4,
+      "B": 7,
+      "k": [
+        5,
+        17,
+        19
+      ],
+      "rows": 4,
+      "points": 44,
+      "classes": 131,
+      "nonempty": 78,
+      "kept": 82,
+      "excluded": 50,
+      "original_abs_sum": 10,
+      "lifted_abs_sum": 78,
+      "largest_abs_sum": 2
+    },
+    {
+      "W": 2048,
+      "A": 7,
+      "B": 11,
+      "k": [
+        5,
+        7,
+        11
+      ],
+      "rows": 19,
+      "points": 88,
+      "classes": 207,
+      "nonempty": 114,
+      "kept": 120,
+      "excluded": 144,
+      "original_abs_sum": 38,
+      "lifted_abs_sum": 112,
+      "largest_abs_sum": 2
+    },
+    {
+      "W": 3003,
+      "A": 11,
+      "B": 13,
+      "k": [
+        5,
+        17,
+        19
+      ],
+      "rows": 17,
+      "points": 49,
+      "classes": 315,
+      "nonempty": 65,
+      "kept": 67,
+      "excluded": 80,
+      "original_abs_sum": 23,
+      "lifted_abs_sum": 63,
+      "largest_abs_sum": 1
+    },
+    {
+      "W": 10007,
+      "A": 16,
+      "B": 19,
+      "k": [
+        13,
+        17,
+        19
+      ],
+      "rows": 193,
+      "points": 2100,
+      "classes": 7165,
+      "nonempty": 4567,
+      "kept": 4678,
+      "excluded": 1622,
+      "original_abs_sum": 464,
+      "lifted_abs_sum": 4562,
+      "largest_abs_sum": 2
+    },
+    {
+      "W": 30030,
+      "A": 16,
+      "B": 33,
+      "k": [
+        17,
+        19,
+        23
+      ],
+      "rows": 35,
+      "points": 135,
+      "classes": 1484,
+      "nonempty": 285,
+      "kept": 285,
+      "excluded": 120,
+      "original_abs_sum": 73,
+      "lifted_abs_sum": 285,
+      "largest_abs_sum": 1
+    },
+    {
+      "W": 65521,
+      "A": 12,
+      "B": 19,
+      "k": [
+        7,
+        11,
+        13
+      ],
+      "rows": 142,
+      "points": 13320,
+      "classes": 2904,
+      "nonempty": 2904,
+      "kept": 25329,
+      "excluded": 14631,
+      "original_abs_sum": 1174,
+      "lifted_abs_sum": 6749,
+      "largest_abs_sum": 12
+    }
+  ],
+  "totals": {
+    "classes": 12206,
+    "nonempty": 8013,
+    "kept": 30561,
+    "excluded": 16647,
+    "rows": 410,
+    "points": 15736
+  }
+}

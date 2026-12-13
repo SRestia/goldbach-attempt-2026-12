@@ -1,0 +1,30 @@
+pairs 4808080 squarefree r>=2: 607925
+h=0.0625  max|g(x)+g(1-x)|=1.80e-16  max|g| off band=0.00e+00  max|g|/h=1.175
+h=0.0312  max|g(x)+g(1-x)|=1.67e-16  max|g| off band=0.00e+00  max|g|/h=1.175
+h=0.0100  max|g(x)+g(1-x)|=1.56e-16  max|g| off band=0.00e+00  max|g|/h=1.175
+h=0.2000  max|g(x)+g(1-x)|=3.33e-16  max|g| off band=0.00e+00  max|g|/h=1.175
+h=0.3000  max|g(x)+g(1-x)|=3.33e-16  max|g| off band=0.00e+00  max|g|/h=1.175
+h=0.0625 identity max err over 607925 squarefree r: 2.00e-15; max|G| on mu=1: 1.0e-15
+    prime: n=78498 maxerr=0.0e+00  mu=+1 (even omega): n=304068 maxerr=1.0e-15  mu=-1 composite (odd omega>=3): n=225359 maxerr=2.0e-15
+h=0.0312 identity max err over 607925 squarefree r: 1.33e-15; max|G| on mu=1: 7.1e-16
+    prime: n=78498 maxerr=0.0e+00  mu=+1 (even omega): n=304068 maxerr=7.1e-16  mu=-1 composite (odd omega>=3): n=225359 maxerr=1.3e-15
+h=0.0100 identity max err over 607925 squarefree r: 1.11e-15; max|G| on mu=1: 6.6e-16
+    prime: n=78498 maxerr=0.0e+00  mu=+1 (even omega): n=304068 maxerr=6.6e-16  mu=-1 composite (odd omega>=3): n=225359 maxerr=1.1e-15
+h=0.2000 identity max err over 607925 squarefree r: 1.69e-15; max|G| on mu=1: 1.5e-15
+    prime: n=78498 maxerr=0.0e+00  mu=+1 (even omega): n=304068 maxerr=1.5e-15  mu=-1 composite (odd omega>=3): n=225359 maxerr=1.7e-15
+h=0.3000 identity max err over 607925 squarefree r: 1.33e-15; max|G| on mu=1: 1.3e-15
+    prime: n=78498 maxerr=0.0e+00  mu=+1 (even omega): n=304068 maxerr=1.3e-15  mu=-1 composite (odd omega>=3): n=225359 maxerr=1.2e-15
+r=1 with x_1:=0: (1-mu)H+G = 0.0 (LHS 0)
+r=1 with x_1:=0: (1-mu)H+G = 0.0 (LHS 0)
+N=999998 h=0.0625  O/M=1.0227  Rhalf/M=1.0152  D/M=0.0382  E/M=0.1591  check O-sum(S_j)+Esgn-Rhalf=0.00e+00  sumS_j-twist_total=1.42e-13
+    1+lambda model: error term sum w(1+mu)G = -2.51e-13
+N=999998 h=0.0312  O/M=1.0171  Rhalf/M=1.0152  D/M=0.0387  E/M=0.0412  check O-sum(S_j)+Esgn-Rhalf=7.28e-12  sumS_j-twist_total=3.69e-13
+    1+lambda model: error term sum w(1+mu)G = -1.11e-13
+N=1000000 h=0.0625  O/M=1.0269  Rhalf/M=1.0207  D/M=0.0252  E/M=0.1174  check O-sum(S_j)+Esgn-Rhalf=0.00e+00  sumS_j-twist_total=-3.94e-13
+    1+lambda model: error term sum w(1+mu)G = -3.23e-13
+N=1000000 h=0.0312  O/M=1.0211  Rhalf/M=1.0207  D/M=0.0261  E/M=0.0310  check O-sum(S_j)+Esgn-Rhalf=-7.28e-12  sumS_j-twist_total=-1.65e-13
+    1+lambda model: error term sum w(1+mu)G = -8.36e-15
+N=510510 h=0.0625  O/M=0.9478  Rhalf/M=1.0167  D/M=0.0800  E/M=0.0118  check O-sum(S_j)+Esgn-Rhalf=0.00e+00  sumS_j-twist_total=-1.82e-12
+    1+lambda model: error term sum w(1+mu)G = -1.04e-13
+N=510510 h=0.0312  O/M=0.9297  Rhalf/M=1.0167  D/M=0.0887  E/M=0.0024  check O-sum(S_j)+Esgn-Rhalf=0.00e+00  sumS_j-twist_total=0.00e+00
+    1+lambda model: error term sum w(1+mu)G = 2.60e-13

@@ -1,0 +1,1 @@
+﻿B H n pairs 2048 16 8886110 5514289 sign failures 0 last weak cell 11531 threshold 5.630859375
