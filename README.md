@@ -2,6 +2,8 @@
 
 This is our own archive of a roughly 30-hour attempt at the binary Goldbach conjecture. It was run by one person coordinating several AI models: Claude, GPT 6.3 and Gemini.
 
+> **Project difficulty · v1　116/120 · 6-high**　No [v2 rating](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md) for this problem.
+
 **Status: not solved.**
 - Most analytic results assume Dirichlet GRH.
 - All material was produced and cross-checked by AI models. None of it has been peer reviewed.
@@ -27,6 +29,10 @@ This is our own archive of a roughly 30-hour attempt at the binary Goldbach conj
 - **Where it stops.** The remaining gap is a covariance/prime-pair deviation estimate of size o(·), which the overnight drafts 13–16 isolate.
 
 ## Difficulty in our project
+
+### Original rating and scale (v1)
+
+The new card Q0802 concerns the Hardy–Littlewood asymptotic for the number of representations. The binary Goldbach conjecture itself has no v2 rating. See the [scope of v2](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md#覆盖范围).
 
 In our project the binary Goldbach conjecture is rated **116/120, layer 6-high**. This repository records an unsuccessful attempt (progress 0%, stopped); the rating is given for context only.
 
