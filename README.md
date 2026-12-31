@@ -1,4 +1,27 @@
-# Binary Goldbach attempt (2026-12-12 to 12-13): working archive
+# 二元哥德巴赫猜想
+
+**Binary Goldbach conjecture · Open**
+
+`解析数论` `素数加法`　[项目难度 v1](https://github.com/SRestia/ai-for-math-research/blob/main/docs/scoring-v2.md) **116 · 6-high**（旧分，暂无 v2）　·　开放约 284 年（1742–2026）
+
+[全部研究档案](https://github.com/SRestia/ai-for-math-research#研究档案)　·　[杨–米尔斯](https://github.com/SRestia/yang-mills-attempt-2026-12)　·　[强宇宙监督](https://github.com/SRestia/strong-cosmic-censorship)
+
+> [!NOTE]
+> **原题未解，研究暂停。** 每个大于 2 的偶数都能写成两个素数之和吗？2026 年 12 月 12–13 日，我们用约 30 小时尝试了几条路线，最后仍缺少一项抵消估计。
+
+[全程讲解](全程讲解.md)　·　[与 goldbach.tech 的对照](与goldbach.tech的对照.md)　·　[撤回的草稿](daytime/withdrawn-drafts/)
+
+## 研究记录
+
+| 阶段 | 尝试 | 结果 |
+|---|---|---|
+| [白天](daytime/pure-and-huang-li/) | 沿 Huang–Li 路线研究奇偶障碍 | 在附加假设下，目标归结为 $T(N)=o(N)$ |
+| [夜间](overnight-century/) | 估计素数对的偏差和协方差 | 只得到 $T(N) \ll N(\log N)^{3/2+\varepsilon}$，仍不够小 |
+
+多数解析推导假设狄利克雷广义黎曼猜想。原稿含已撤回的论断，未经同行评审。
+
+<details>
+<summary>English archive guide · Original notes and rating</summary>
 
 This is our own archive of a roughly 30-hour attempt at the binary Goldbach conjecture. It was run by one person coordinating several AI models: Claude, GPT 6.3 and Gemini.
 
@@ -46,3 +69,5 @@ In our project the binary Goldbach conjecture is rated **116/120, layer 6-high**
 | 4 (low / medium / high) | 61–67 / 68–73 / 74–80 | Months to years for experts, or large computations | R(4,5) = 25; nonexistence of a projective plane of order 10 |
 | 5 (low / medium / high) | 81–87 / 88–93 / 94–100 | Open for decades; breakthroughs by top teams | Sensitivity conjecture; four colour theorem; bounded prime gaps |
 | 6 (low / medium / high) | 101–107 / 108–113 / 114–120 | Central problems open for 50–100+ years up to Millennium level | Mordell conjecture; Fermat's Last Theorem; Poincaré conjecture |
+
+</details>
